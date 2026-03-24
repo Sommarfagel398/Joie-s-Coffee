@@ -1,0 +1,50 @@
+[
+        {
+            "Coffee": "Expresso", 
+            "Size" : "Regular", 
+            "hot" : 180, 
+            "cold" : 200
+        },
+        {
+            "Coffee": "Double", 
+            "Size" : "Regular", 
+            "hot": 200,
+            "cold" : 220
+        },
+        {
+            "Coffee": "Cappucino", 
+            "Size" : "Regular", 
+            "hot": 220,
+            "cold": 240
+        },
+        {
+            "Coffee": "Cafe Latte", 
+            "Size" : "Regular", 
+            "hot" : 220,
+            "cold" : 240
+        },
+        {
+            "Coffee": "Americano", 
+            "Size" : "Regular", 
+            "hot" : 180,
+            "cold" : 200
+        },
+        {
+            "Coffee": "Cafe Mocha", 
+            "Size" : "Regular", 
+            "hot" : 220,
+            "cold" : 240
+        },
+        {
+            "Coffee": "Macchiato", 
+            "Size" : "Regular", 
+            "hot" : 220,
+            "cold" : 240
+        },
+        {
+            "Coffee": "Chocolate", 
+            "Size" : "Regular", 
+            "hot" : 230,
+            "cold" : 250
+        }
+    ]

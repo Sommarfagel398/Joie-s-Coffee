@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Sample</title>
+</head>
+
+<body>
+    <h1 div="Head">Joei's Coffee Daily</h1>
+    <h2 div="available">Available</h2>
+    <link rel="stylesheet" href="index.css">
+    <table>
+        <thead>
+            <tr>
+                <th>Coffee</th>
+                <th>Size</th>
+                <th>Price (HOT)</th>
+                <th>Price (COLD)</th>
+            </tr>
+        </thead>
+        <tbody id="coffee">
+
+        </tbody>
+    </table>
+
+<script>
+fetch("sample.json")
+.then(response => response.json())
+.then(data => {
+
+    const table = document.getElementById("coffee");
+
+    data.forEach(coffee => {
+        const row = document.createElement("tr");
+
+        row.innerHTML = `
+            <td>${coffee.Coffee}</td>
+            <td>${coffee.Size}</td>
+            <td> ₱${coffee.hot}</td>
+            <td> ₱${coffee.cold}</td>
+        `;
+
+        table.appendChild(row);
+    });
+
+});
+</script>
+
+</body>
+</html>
